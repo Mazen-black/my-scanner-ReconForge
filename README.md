@@ -11,6 +11,19 @@
 
 **Project status:** Educational / portfolio project. Findings are investigation leads, not proof of vulnerability or exploitability.
 
+![ReconForge HTML dashboard from an authorized Metasploitable 2 lab scan](evidence/metasploitable2-2026-11-26-nvd/dashboard.png)
+
+*The generated HTML dashboard from a bounded scan of an authorized Metasploitable 2 lab VM. Context and the console screenshot: [evidence](evidence/README.md).*
+
+## Quickstart
+
+```bash
+sudo apt install nmap git python3-venv && git clone https://github.com/Mazen-black/my-scanner-ReconForge.git && cd my-scanner-ReconForge && python3 -m venv .venv && source .venv/bin/activate && pip install .
+reconforge --authorized --target 192.0.2.10 --output report.json --html-output report.html
+```
+
+It scans a target you are authorized to assess with Nmap, matches the observed services against NVD CVE records, and writes a JSON report plus a standalone HTML dashboard. Python 3.10+ and Nmap on `PATH` are required, and every finding is a review lead for manual validation, not proof of a vulnerability.
+
 ## Features
 
 - Uses Nmap for port scanning and service/version detection.
