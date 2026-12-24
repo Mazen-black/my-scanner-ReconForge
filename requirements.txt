@@ -3,4 +3,4 @@ charset-normalizer==3.5.3
 idna==3.21
 python-nmap==0.7.1
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
